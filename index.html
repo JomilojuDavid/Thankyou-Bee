@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You</title>
+    <style>
+        /* Importing Google Fonts for a romantic look */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@300;400;600&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            /* Soft Pink Gradient Background */
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            background: linear-gradient(to top, #fad0c4 0%, #ffd1ff 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #4a4a4a;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 90%;
+            margin: 20px;
+            text-align: center;
+            border: 1px solid #fff;
+            backdrop-filter: blur(5px);
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #d63384;
+            font-size: 3rem;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .highlight {
+            color: #d63384;
+            font-weight: 600;
+        }
+
+        .big-wins {
+            margin-top: 40px;
+            border-top: 1px solid #ffccd5;
+            padding-top: 20px;
+        }
+
+        /* Animation for the text appearing */
+        .fade-in {
+            animation: fadeIn 2s ease-in;
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Mobile adjustments */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            .container { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container fade-in">
+        <h1>Us</h1>
+
+        <p>
+            Too much connections to be just friends,<br>
+            Too much problems to be couples,<br>
+            But something that refuses to disappear.
+        </p>
+
+        <p>
+            We tried to redefine it. We tried to simplify it. We tried to pretend it was lighter than it actually was.
+            But how do you call something that still feels like home and chaos at the same time?
+        </p>
+
+        <p>
+            There was too much depth to act casual. Too much history to act indifferent. Too many late nights, shared fears, inside jokes, and moments that almost became something more.
+            We knew each other's silences. We knew each other's wounds. We knew exactly where it hurt.
+            And maybe that was the problem.
+        </p>
+
+        <p>
+            Because connection alone doesn't build peace. Chemistry alone doesn't create stability. Memories alone don't fix incompatibility.
+            So you stand there, somewhere between holding on and letting go. Not together. Not strangers. Just suspended.
+        </p>
+
+        <p class="highlight">
+            But that doesn't mean we should give up!
+        </p>
+
+        <p>
+            Patterns and Stories keep on giving you a doubt,<br>
+            But you know in all these, What's more important is the joy that comes with finally getting it after the struggles, hardships and Tests.
+        </p>
+
+        <div class="big-wins">
+            <p>I want to celebrate the big wins with you</p>
+            <p>I want to celebrate the small wins with you</p>
+            <p>I want to be there in the crowd applauding, cheering you and screaming out my lungs for you cos <span class="highlight">I AM PROUD OF YOU.</span></p>
+            <p>I want you to see us win</p>
+            <p>I want you to see us get there</p>
+            <p class="highlight" style="font-size: 1.3rem; margin-top: 30px;">So please DON'T GIVE UP.</p>
+        </div>
+    </div>
+
+</body>
+</html>
